@@ -1,0 +1,23 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: mail-service
+  messages:
+    encoding: UTF-8
+
+  datasource:
+    username: ${POSTGRES_USERNAME}
+    password: ${POSTGRES_PASSWORD}
+    url: ${POSTGRES_URL}
+
+  mail:
+      base:
+        protocol: smtp
+        host: ${BASE_MAIL_HOST}
+        port: ${BASE_MAIL_PORT}
+        username: ${BASE_MAIL_USERNAME}
+        password: ${BASE_MAIL_PASSWORD}
+        auth: true
+        starttls: true
